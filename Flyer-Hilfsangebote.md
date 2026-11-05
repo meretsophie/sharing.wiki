@@ -2,11 +2,6 @@
 
 **Du möchtest Beratung, Unterstützung oder darüber reden?**
 Diese Stellen sind für dich da.
-
-![kostenlos](https://img.shields.io/badge/-%E2%9C%93%20kostenlos-a6dcf6?style=for-the-badge)
-![vertraulich](https://img.shields.io/badge/-%E2%9C%93%20vertraulich-a6dcf6?style=for-the-badge)
-![anonym](https://img.shields.io/badge/-%E2%9C%93%20anonym-a6dcf6?style=for-the-badge)
-
 [Flyer Hilfsangebote.pdf](https://github.com/user-attachments/files/34415970/Flyer.Hilfsangebote.pdf)
 
 ---
